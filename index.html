@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Глобальное потепление — тест</title>
+<meta name="claude:search" content="Тёмно-оранжевый интерактивный тест по теме «Глобальное потепление» на русском языке: пять заданий разных типов, мгновенная проверка, огромное анимированное солнце, тихие звуки огня и сирены. При 4–5 баллах выдаётся скачиваемый билет-пропуск на итоговый проект с именем и солнцем.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#0d0603;--panel:#1d0f07;--line:#4d2b16;--txt:#ffeedd;--mut:#b99578;--acc:#ff9a3c;--amber:#ff7a1a;--ok:#5fd68f;--bad:#ff4040;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:linear-gradient(#1f0d04,#080302) fixed;color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+body.shake{animation:sh .6s}
+@keyframes sh{0%,100%{transform:none}15%{transform:translate(-7px,2px)}30%{transform:translate(7px,-3px)}50%{transform:translate(-5px,3px)}70%{transform:translate(3px,-2px)}}
+header{position:relative;border-bottom:1px solid var(--line);background:#1a0a04;overflow:hidden}
+#sky{display:block;width:100%;height:240px}
+header h1{position:absolute;left:0;right:0;top:20px;text-align:center;margin:0;font:800 clamp(26px,7vw,54px)/1 Impact,"Arial Black",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff3e0;text-shadow:0 0 24px #000,0 3px 0 #5a1f00;pointer-events:none}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h2{margin:0 0 14px;font-size:20px}
+.sub{color:var(--mut);margin:0 0 18px}
+.card{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:8px;padding:20px;box-shadow:0 10px 40px #000a}
+.bar{display:flex;gap:6px;margin:0 0 16px}
+.bar i{flex:1;height:6px;background:var(--line);border-radius:3px}
+.bar i.on{background:var(--acc)}.bar i.ok{background:var(--ok)}.bar i.no{background:var(--bad)}
+.tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;margin:8px 0;border:1px solid var(--line);border-radius:8px;cursor:pointer;background:#140a05}
+.opt:hover,.chip:hover{border-color:var(--acc)}
+.opt input{margin-top:5px;accent-color:var(--amber)}
+.opt.sel,.chip.sel{border-color:var(--acc);background:#3a1b0b}
+.opt.good,.chip.good{border-color:var(--ok);background:#10281a}.opt.wrong,.chip.wrong{border-color:var(--bad);background:#3a1210}
+.row{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+.row b{flex:1 1 160px}
+.grp{margin:14px 0 6px;color:var(--mut);font-size:14px}
+select,input[type=text],input[type=number]{background:#140a05;color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit;max-width:100%}
+select{flex:2 1 220px}
+input[type=text],input[type=number]{width:100%}
+button{font:700 15px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;border:0;border-radius:8px;padding:13px 22px;cursor:pointer;background:var(--amber);color:#1a0800}
+button:hover{filter:brightness(1.12)}
+button.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+.chip{display:inline-block;padding:9px 14px;margin:4px 6px 4px 0;border:1px solid var(--line);border-radius:8px;background:#140a05;cursor:pointer}
+.chip em{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--amber);color:#1a0800;font-weight:800;font-size:13px}
+.verdict{margin-top:16px;padding:14px;border-radius:8px;font-weight:700}
+.verdict.ok{background:#10281a;border:1px solid var(--ok);color:var(--ok)}
+.verdict.no{background:#3a1210;border:1px solid var(--bad);color:var(--bad)}
+.verdict p{margin:6px 0 0;font-weight:400;color:var(--txt)}
+.actions{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.score{font:800 64px/1 Impact,system-ui,sans-serif;color:var(--amber)}
+.res{display:flex;gap:8px;margin:12px 0}
+.res span{width:34px;height:34px;border-radius:8px;display:grid;place-items:center;font-weight:800}
+.res .ok{background:#10281a;color:var(--ok);border:1px solid var(--ok)}.res .no{background:#3a1210;color:var(--bad);border:1px solid var(--bad)}
+.ticketbox{overflow-x:auto;margin:14px 0}
+#tk{max-width:100%;height:auto;border-radius:10px;display:block}
+label.l{display:block;margin:12px 0 6px;color:var(--mut)}
+.note{color:var(--mut);font-size:14px;margin-top:10px}
+.snd{position:absolute;top:calc(env(safe-area-inset-top,0px) + 8px);right:10px;padding:7px 12px;font-size:12px;background:#0d0603cc;z-index:2}
+</style>
+</head>
+<body>
+<header><canvas id="sky"></canvas><h1>Глобальное потепление</h1><button class="ghost snd" id="snd">🔊 Звук: вкл</button></header>
+<div class="wrap">
+  <p class="sub">Тест из 5 заданий. После каждого ответа вы сразу увидите результат.</p>
+  <div id="app"></div>
+</div>
+<script>
+const Q=[
+{t:'single',q:'Что является основной причиной современного глобального потепления?',o:['Изменение солнечной активности','Выбросы парниковых газов в результате деятельности человека','Естественные колебания климата','Смещение оси Земли'],a:1,ex:'Правильный ответ: б) Выбросы парниковых газов в результате деятельности человека.'},
+{t:'multi',q:'Выберите все парниковые газы, способствующие глобальному потеплению:',o:['Углекислый газ (CO₂)','Метан (CH₄)','Кислород (O₂)','Закись азота (N₂O)','Азот (N₂)'],a:[0,1,3],ex:'Правильный ответ: а, б, г.'},
+{t:'order',q:'Расположите этапы усиления парникового эффекта в правильном порядке (нажимайте по порядку):',o:['Повышение средней температуры на Земле','Выброс парниковых газов в атмосферу','Нарушение экологического баланса (таяние ледников, подъём уровня океана)','Накопление газов в атмосфере и задержка тепла'],a:[1,3,0,2],ex:'Правильный ответ: б → г → а → в.'},
+{t:'num',q:'За последние 100 лет средняя температура на Земле повысилась на 1,1 °C. Если потепление будет продолжаться со средней скоростью 0,02 °C в год, на сколько градусов повысится температура за следующие 50 лет?',a:1,ex:'0,02 × 50 = 1 °C. Ответ: 1.'},
+{t:'match',q:'Соотнесите последствие глобального потепления и его проявление:',terms:['1. Таяние ледников','2. Изменение климата','3. Нагрев океана'],defs:['А. Подъём уровня Мирового океана','Б. Учащение засух и экстремальных погодных явлений','В. Гибель коралловых рифов и изменение морских экосистем'],a:[0,1,2],ex:'Правильный ответ: 1 — А, 2 — Б, 3 — В.'}
+];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],app=$('#app'),L='абвгд';
+let i=0,res=[],cur=null,done=false;
+
+function bar(){return '<div class="bar">'+Q.map((_,k)=>'<i class="'+(k<res.length?(res[k]?'ok':'no'):k==i?'on':'')+'"></i>').join('')+'</div>'}
+function start(){i=0;res=[];intro()}
+function intro(){app.innerHTML='<div class="card"><div class="tag">Тепловая тревога</div><h2>Проверьте, что вы знаете о глобальном потеплении</h2><p class="sub">5 заданий: один ответ, несколько ответов, последовательность, задача и соответствия.<br>3 балла и меньше — тест нужно пройти заново.<br>4–5 баллов — вы получаете билет-пропуск на итоговый проект.</p><button id="go">Начать тест</button></div>';$('#go').onclick=()=>{fire(3,.08);show()}}
+function show(){
+  const q=Q[i];done=false;cur=q.t=='multi'||q.t=='order'?[]:q.t=='match'?Array(q.terms.length).fill(-1):null;
+  let h='<div class="card">'+bar()+'<div class="tag">Задание '+(i+1)+' из '+Q.length+'</div><h2>'+q.q+'</h2><div id="body">';
+  if(q.t=='single'||q.t=='multi')h+=q.o.map((o,k)=>'<label class="opt" data-k="'+k+'"><input type="'+(q.t=='single'?'radio':'checkbox')+'" name="o"> <span>'+L[k]+') '+o+'</span></label>').join('');
+  if(q.t=='match')h+=q.terms.map((t,k)=>'<div class="row"><b>'+t+'</b><select data-k="'+k+'"><option value="-1">— выберите —</option>'+q.defs.map((d,n)=>'<option value="'+n+'">'+d+'</option>').join('')+'</select></div>').join('');
+  if(q.t=='order')h+='<div id="chips">'+q.o.map((o,k)=>'<div class="chip" data-k="'+k+'"><em hidden></em> <span>'+L[k]+') '+o+'</span></div>').join('')+'</div><button class="ghost" id="rs">Сбросить</button>';
+  if(q.t=='num')h+='<input type="number" step="any" inputmode="decimal" id="n" placeholder="Градусов, °C">';
+  h+='</div><div id="out"></div><div class="actions"><button id="chk">Проверить</button></div></div>';
+  app.innerHTML=h;bind(q)
+}
+function bind(q){
+  if(q.t=='single'||q.t=='multi')$$('.opt').forEach(el=>{const inp=el.querySelector('input'),k=+el.dataset.k;inp.onchange=()=>{if(done)return;
+    if(q.t=='single'){cur=k;$$('.opt').forEach(x=>x.classList.toggle('sel',x==el))}
+    else{cur=$$('.opt').filter(x=>x.querySelector('input').checked).map(x=>+x.dataset.k);el.classList.toggle('sel',inp.checked)}}});
+  if(q.t=='match')$$('select').forEach(s=>s.onchange=()=>cur[+s.dataset.k]=+s.value);
+  if(q.t=='order'){const upd=()=>$$('.chip').forEach(c=>{const p=cur.indexOf(+c.dataset.k),em=c.querySelector('em');c.classList.toggle('sel',p>=0);em.hidden=p<0;em.textContent=p+1});
+    $$('.chip').forEach(c=>c.onclick=()=>{if(done)return;const k=+c.dataset.k;if(!cur.includes(k)){cur.push(k);upd()}});
+    $('#rs').onclick=()=>{if(!done){cur=[];upd()}}}
+  if(q.t=='num')$('#n').oninput=e=>cur=e.target.value;
+  $('#chk').onclick=check
+}
+function check(){
+  const q=Q[i];let ok=false,ready=true;
+  if(q.t=='single'){ready=cur!==null;ok=cur===q.a}
+  if(q.t=='multi'){ready=cur.length>0;ok=cur.length==q.a.length&&q.a.every(x=>cur.includes(x))}
+  if(q.t=='match'){ready=!cur.includes(-1);ok=q.a.every((x,k)=>cur[k]===x)}
+  if(q.t=='order'){ready=cur.length==q.o.length;ok=q.a.every((x,k)=>cur[k]===x)}
+  if(q.t=='num'){const v=parseFloat(String(cur).replace(',','.'));ready=!isNaN(v);ok=ready&&Math.abs(v-q.a)<=0.005}
+  if(!ready){$('#out').innerHTML='<div class="verdict no">Сначала дайте ответ'+(q.t=='order'?': нажмите на все этапы':q.t=='match'?' для каждой строки':'')+'.</div>';return}
+  done=true;res.push(ok);
+  if(q.t=='single'||q.t=='multi')$$('.opt').forEach(el=>{const k=+el.dataset.k,good=q.t=='single'?k==q.a:q.a.includes(k),chosen=q.t=='single'?cur==k:cur.includes(k);el.classList.remove('sel');if(good)el.classList.add('good');else if(chosen)el.classList.add('wrong');el.querySelector('input').disabled=true});
+  if(q.t=='order')$$('.chip').forEach(c=>{const k=+c.dataset.k;c.classList.remove('sel');if(cur.indexOf(k)==q.a.indexOf(k))c.classList.add('good');else c.classList.add('wrong')});
+  $$('select,#n').forEach(e=>e.disabled=true);
+  if(!ok){document.body.classList.remove('shake');void document.body.offsetWidth;document.body.classList.add('shake');surge();siren(1.6,.035)}else{tick()}
+  $('#out').innerHTML='<div class="verdict '+(ok?'ok':'no')+'">'+(ok?'✔ Правильно!':'✖ Неправильно')+'<p>'+q.ex+'</p></div>';
+  const b=$('#chk');b.textContent=i<Q.length-1?'Далее':'Узнать результат';b.onclick=()=>{if(i<Q.length-1){i++;show()}else finish()}
+}
+function finish(){
+  const sc=res.filter(Boolean).length,pass=sc>=4;
+  if(pass){fire(3.5,.08);tick()}else{siren(2.6,.035);surge()}
+  let h='<div class="card"><div class="tag">Результат</div><div class="score">'+sc+' / '+Q.length+'</div><div class="res">'+res.map((r,k)=>'<span class="'+(r?'ok':'no')+'">'+(k+1)+'</span>').join('')+'</div>';
+  if(!pass){h+='<div class="verdict no">Тест не пройден. При 1–3 баллах его нужно пройти заново.</div><div class="actions"><button id="again">Пройти заново</button></div>';app.innerHTML=h+'</div>';$('#again').onclick=start;return}
+  h+='<div class="verdict ok">Тест пройден! Вы получаете билет-пропуск на итоговый проект по теме «Глобальное потепление».</div><label class="l" for="nm">Имя и фамилия для билета</label><input type="text" id="nm" maxlength="40" placeholder="Например: Анна Иванова"><div class="ticketbox"><canvas id="tk" width="900" height="480"></canvas></div><div class="actions"><button id="dl">Скачать билет</button><button class="ghost" id="again">Пройти тест ещё раз</button></div><div class="note" id="nt"></div></div>';
+  app.innerHTML=h;const code='GW-'+String(Math.floor(Math.random()*9000+1000));
+  const nm=$('#nm');nm.oninput=()=>ticket(nm.value.trim(),code,sc);ticket('',code,sc);
+  $('#again').onclick=start;
+  $('#dl').onclick=async()=>{const n=nm.value.trim();if(!n){$('#nt').textContent='Введите имя и фамилию, чтобы они появились на билете.';nm.focus();return}
+    ticket(n,code,sc);const c=$('#tk');
+    const blob=await new Promise(r=>c.toBlob(r,'image/png'));
+    try{const d=await claude.use('downloads');if(!d)throw 0;await d.save({filename:'bilet-global-warming.png',data:blob});$('#nt').textContent='Билет сохранён.'}
+    catch(e){$('#nt').textContent='Автоматическое скачивание недоступно. Нажмите на билет и удерживайте (или правой кнопкой мыши) и выберите «Сохранить изображение».';swap(c)}}
+}
+function swap(c){if($('#tkimg'))return;const im=new Image();im.id='tkimg';im.src=c.toDataURL('image/png');im.style.cssText='max-width:100%;height:auto;border-radius:10px;display:block';c.replaceWith(im)}
+
+/* солнце */
+function sun(x,cx0,cy,R,ph,p){
+  let g=x.createRadialGradient(cx0,cy,R*.8,cx0,cy,R*3.4);g.addColorStop(0,'rgba(255,150,40,'+.6*Math.min(p,1.2)+')');g.addColorStop(1,'rgba(255,90,0,0)');x.fillStyle=g;x.beginPath();x.arc(cx0,cy,R*3.4,0,7);x.fill();
+  for(let k=0;k<32;k++){const a=k/32*6.283+ph*.25,len=R*(1.3+.4*Math.sin(k*1.7+ph*2))*p,w=.07;x.fillStyle='rgba(255,'+(150+k%3*25)+',50,.55)';x.beginPath();x.moveTo(cx0+Math.cos(a-w)*R*1.02,cy+Math.sin(a-w)*R*1.02);x.lineTo(cx0+Math.cos(a)*(R+len*.6),cy+Math.sin(a)*(R+len*.6));x.lineTo(cx0+Math.cos(a+w)*R*1.02,cy+Math.sin(a+w)*R*1.02);x.fill()}
+  g=x.createRadialGradient(cx0-R*.3,cy-R*.3,R*.1,cx0,cy,R);g.addColorStop(0,'#fffbd0');g.addColorStop(.45,'#ffc83d');g.addColorStop(1,'#ff6a10');x.fillStyle=g;x.beginPath();x.arc(cx0,cy,R,0,7);x.fill();
+  x.strokeStyle='rgba(255,230,150,.5)';x.lineWidth=Math.max(2,R*.03);for(let k=0;k<5;k++){const a=ph*.4+k*1.3;x.beginPath();x.arc(cx0,cy,R*(.55+.1*k),a,a+.9);x.stroke()}
+}
+function ground(x,W,H,top,ph){
+  x.fillStyle='#120704';x.beginPath();x.moveTo(0,H);for(let n=0;n<=W;n+=8)x.lineTo(n,top+Math.sin(n/50)*3);x.lineTo(W,H);x.fill();
+  x.strokeStyle='rgba(255,110,20,.8)';x.lineWidth=2;let s=5;const r=()=>(s=(s*9301+49297)%233280)/233280;
+  for(let k=0;k<9;k++){let px=r()*W,py=top+4;x.beginPath();x.moveTo(px,py);for(let n=0;n<4;n++){px+=(r()-.5)*70;py+=6+r()*(H-top)/4;x.lineTo(px,py)}x.stroke()}
+}
+function ticket(name,code,sc){
+  const c=$('#tk');if(!c)return;const x=c.getContext('2d'),W=900,H=480;
+  let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a0d03');g.addColorStop(.7,'#8a3407');g.addColorStop(1,'#e06a10');x.fillStyle=g;x.fillRect(0,0,W,H);
+  sun(x,700,210,115,1.2,1);
+  ground(x,W,H,425,0);
+  x.strokeStyle='#ffb347';x.lineWidth=4;x.strokeRect(14,14,W-28,H-28);
+  x.fillStyle='#ffb347';x.font='800 20px Impact,Arial Black,sans-serif';x.fillText('БИЛЕТ-ПРОПУСК',48,70);
+  x.fillStyle='#fff';x.font='800 40px Impact,Arial Black,sans-serif';x.fillText('ИТОГОВЫЙ ПРОЕКТ',48,125);
+  x.fillStyle='#ffe2b8';x.font='700 22px system-ui,sans-serif';x.fillText('Тема: «Глобальное потепление»',48,162);
+  x.fillStyle='#ffd7a8';x.font='15px system-ui,sans-serif';x.fillText('Владелец билета',48,236);
+  x.fillStyle='#fff';let f=36;x.font='700 '+f+'px system-ui,sans-serif';const t=name||'Имя Фамилия';while(x.measureText(t).width>440&&f>16){f-=2;x.font='700 '+f+'px system-ui,sans-serif'}
+  x.globalAlpha=name?1:.45;x.fillText(t,48,280);x.globalAlpha=1;
+  x.fillStyle='#fff3d0';x.fillRect(48,296,420,3);
+  x.fillStyle='#ffe2b8';x.font='15px system-ui,sans-serif';x.fillText('Результат теста: '+sc+' из 5',48,336);x.fillText('№ '+code+'  ·  '+new Date().toLocaleDateString('ru-RU'),48,362);
+}
+
+/* звук: тихий ветер и сирена, синтез в браузере */
+let AC=null,sndOn=true;
+function ac(){if(!sndOn)return null;try{if(!AC)AC=new(window.AudioContext||window.webkitAudioContext)();if(AC.state=='suspended')AC.resume();return AC}catch(e){return null}}
+function fire(d,v){const a=ac();if(!a)return;const n=Math.floor(a.sampleRate*d),b=a.createBuffer(1,n,a.sampleRate),o=b.getChannelData(0);let l=0;
+  for(let k=0;k<n;k++){l=(l+.03*(Math.random()*2-1))/1.03;o[k]=l*2.2}
+  for(let k=0;k<d*28;k++){const p=Math.floor(Math.random()*(n-900)),am=.3+Math.random()*.7;for(let j=0;j<700;j++)o[p+j]+=(Math.random()*2-1)*am*Math.exp(-j/(40+Math.random()*60))}
+  const s=a.createBufferSource();s.buffer=b;const f=a.createBiquadFilter();f.type='lowpass';f.frequency.value=2800;const g=a.createGain(),t=a.currentTime;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.3);g.gain.linearRampToValueAtTime(v*.7,t+d*.7);g.gain.linearRampToValueAtTime(0,t+d);
+  s.connect(f);f.connect(g);g.connect(a.destination);s.start()}
+function siren(d,v){const a=ac();if(!a)return;const o=a.createOscillator(),g=a.createGain(),t=a.currentTime;o.type='triangle';
+  for(let k=0;k*1.2<d;k++){o.frequency.setValueAtTime(520,t+k*1.2);o.frequency.linearRampToValueAtTime(860,t+k*1.2+.6);o.frequency.linearRampToValueAtTime(520,t+k*1.2+1.2)}
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.1);g.gain.setValueAtTime(v,t+d-.2);g.gain.linearRampToValueAtTime(0,t+d);
+  o.connect(g);g.connect(a.destination);o.start();o.stop(t+d)}
+function tick(){const a=ac();if(!a)return;const o=a.createOscillator(),g=a.createGain(),t=a.currentTime;o.type='sine';o.frequency.setValueAtTime(700,t);o.frequency.exponentialRampToValueAtTime(1000,t+.15);g.gain.setValueAtTime(.04,t);g.gain.exponentialRampToValueAtTime(.0001,t+.3);o.connect(g);g.connect(a.destination);o.start();o.stop(t+.35)}
+$('#snd').onclick=e=>{sndOn=!sndOn;e.target.textContent=sndOn?'🔊 Звук: вкл':'🔇 Звук: выкл';if(sndOn)fire(1.6,.06)};
+
+/* анимированное солнце */
+const cv=$('#sky'),cx=cv.getContext('2d');let ph=0,boost=1,pulse=1;
+function size(){cv.width=cv.clientWidth*devicePixelRatio;cv.height=240*devicePixelRatio}
+addEventListener('resize',size);size();
+function surge(){boost=3;pulse=1.5}
+const em=Array.from({length:40},()=>({x:Math.random(),y:Math.random(),s:.3+Math.random(),r:1+Math.random()*2}));
+(function loop(){const w=cv.width,h=cv.height,d=devicePixelRatio;cx.clearRect(0,0,w,h);
+  const g=cx.createLinearGradient(0,0,0,h);g.addColorStop(0,'#2a0d03');g.addColorStop(.6,'#8a3407');g.addColorStop(1,'#d9600c');cx.fillStyle=g;cx.fillRect(0,0,w,h);
+  sun(cx,w/2,h*.98,Math.min(w*.2,125*d)*(1+.03*Math.sin(ph*3)),ph*boost,pulse);
+  em.forEach(e=>{e.y-=.0015*e.s*boost;e.x+=Math.sin(ph+e.s*9)*.0006;if(e.y<0){e.y=1;e.x=Math.random()}cx.fillStyle='rgba(255,'+(150+e.s*60|0)+',60,'+(.35+.4*e.s/1.3)+')';cx.fillRect(e.x*w,e.y*h,e.r*d,e.r*d)});
+  for(let k=0;k<3;k++){cx.strokeStyle='rgba(255,170,70,'+(.12-k*.03)+')';cx.lineWidth=3*d;cx.beginPath();for(let x=0;x<=w;x+=6){const y=h-30*d-k*14*d+Math.sin(x/(40*d)+ph*3+k)*4*d;x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()}
+  ground(cx,w,h,h-12*d,ph);
+  ph+=.03;boost+=(1-boost)*.015;pulse+=(1-pulse)*.02;requestAnimationFrame(loop)})();
+intro();
+</script>
+</body>
+</html>
